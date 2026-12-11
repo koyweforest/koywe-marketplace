@@ -1,0 +1,18 @@
+{
+  "name": "koywe-marketplace",
+  "owner": {
+    "name": "Koywe",
+    "email": "soporte@koywe.com"
+  },
+  "metadata": {
+    "description": "Koywe plugins for AI agents: payments, payouts, balances and crypto operations across Latin America.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "koywe",
+      "source": "./plugins/koywe",
+      "description": "Operate your Koywe account from your AI agent. Payouts and other outgoing money wait for a person to approve them in Koywe."
+    }
+  ]
+}
