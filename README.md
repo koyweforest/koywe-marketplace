@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/koywe-wordmark-dark.svg">
+    <img src="docs/assets/koywe-wordmark-light.svg" height="40" alt="Koywe">
+  </picture>
+</p>
+
 # Koywe plugins for AI agents
 
 This repo publishes Koywe's MCP server to AI agent marketplaces: **Cursor** (also known as **Grok Build**) and **Grok Bot**.
