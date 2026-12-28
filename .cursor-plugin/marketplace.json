@@ -5,14 +5,14 @@
     "email": "soporte@koywe.com"
   },
   "metadata": {
-    "description": "Koywe plugins for AI agents: payments, payouts, balances and crypto operations across Latin America.",
+    "description": "Koywe plugins for AI agents: manage your Koywe treasury, from balances and orders to payouts, conversions and payment links.",
     "version": "0.1.0"
   },
   "plugins": [
     {
       "name": "koywe",
       "source": "./plugins/koywe",
-      "description": "Operate your Koywe account from your AI agent. Payouts and other outgoing money wait for a person to approve them in Koywe."
+      "description": "Manage your Koywe treasury from your AI agent: check balances and orders, quote payouts and currency conversions, and create payment links. Sensitive operations, like payouts or new destination accounts, wait for your passkey signature in Koywe and any approvals your policy requires."
     }
   ]
 }

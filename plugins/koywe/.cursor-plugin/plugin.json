@@ -1,8 +1,8 @@
 {
   "name": "koywe",
   "displayName": "Koywe",
-  "version": "0.1.0",
-  "description": "Koywe's hosted MCP server. Check balances and orders, quote and prepare payouts, conversions, transfers and crypto buys, and create payment links and deposits across Latin America. Sign in with your Koywe account; the plugin stores no keys. Payouts, conversions, transfers and crypto buys wait for a person to sign them with their passkey in Koywe.",
+  "version": "0.1.1",
+  "description": "Manage your Koywe treasury from your AI agent: check balances and orders, quote payouts and currency conversions, and create payment links. Sensitive operations, like payouts or new destination accounts, wait for your passkey signature in Koywe and any approvals your policy requires.",
   "author": {
     "name": "Koywe",
     "email": "soporte@koywe.com",
