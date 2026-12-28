@@ -2,7 +2,7 @@
   "name": "koywe",
   "displayName": "Koywe",
   "version": "0.1.1",
-  "description": "Manage your Koywe treasury from your AI agent: check balances and orders, quote payouts and currency conversions, and create payment links. Anything that moves money out of your account waits until you confirm it with your passkey in Koywe.",
+  "description": "Manage your Koywe treasury from your AI agent: check balances and orders, quote payouts and currency conversions, and create payment links. Sensitive operations, like payouts or new destination accounts, wait for your passkey signature in Koywe and any approvals your policy requires.",
   "author": {
     "name": "Koywe",
     "email": "soporte@koywe.com",
