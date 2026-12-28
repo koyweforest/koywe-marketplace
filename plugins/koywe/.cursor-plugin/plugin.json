@@ -1,0 +1,25 @@
+{
+  "name": "koywe",
+  "displayName": "Koywe",
+  "version": "0.1.0",
+  "description": "Koywe's hosted MCP server. Check balances and orders, quote and prepare payouts, conversions, transfers and crypto buys, and create payment links and deposits across Latin America. Sign in with your Koywe account; the plugin stores no keys. Payouts, conversions, transfers and crypto buys wait for a person to sign them with their passkey in Koywe.",
+  "author": {
+    "name": "Koywe",
+    "email": "soporte@koywe.com",
+    "url": "https://www.koywe.com"
+  },
+  "homepage": "https://docs.koywe.com/en/ai-assistants",
+  "repository": "https://github.com/koyweforest/koywe-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "koywe",
+    "koywe payouts",
+    "koywe payins",
+    "koywe payment links",
+    "koywe stablecoins",
+    "koywe balances",
+    "koywe mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
