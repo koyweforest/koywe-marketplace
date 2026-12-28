@@ -2,7 +2,7 @@
   "name": "koywe",
   "displayName": "Koywe",
   "version": "0.1.1",
-  "description": "Manage your Koywe treasury from your AI agent: check balances and orders, quote payouts and currency conversions, and create payment links. The AI prepares, you confirm with your passkey, and Koywe executes. No code or API keys needed.",
+  "description": "Manage your Koywe treasury from your AI agent: check balances and orders, quote payouts and currency conversions, and create payment links. Anything that moves money out of your account waits until you confirm it with your passkey in Koywe. No code or API keys needed.",
   "author": {
     "name": "Koywe",
     "email": "soporte@koywe.com",
